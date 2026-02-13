@@ -1,0 +1,8 @@
+# Ignore full datasets
+aapl_master_cleaned_2017_2025.csv
+
+# Ignore raw data folder
+sales_data/
+
+# Mac junk
+.DS_Store
